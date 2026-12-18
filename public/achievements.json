@@ -4,6 +4,36 @@
     "grade": "Secondary 4",
     "items": [
       {
+        "title": "OSN Informatika",
+        "award": "NATIONAL SILVER",
+        "ranking": "402 points",
+        "filename": ""
+      },
+      {
+        "title": "SJPO",
+        "award": "SILVER",
+        "ranking": "",
+        "filename": "2026SJPO.pdf"
+      },
+      {
+        "title": "AIO",
+        "award": "GOLD",
+        "ranking": "",
+        "filename": "2026AIO.pdf"
+      },
+      {
+        "title": "COMPFEST 18 Junior Competitive Programming Contest",
+        "award": "FINALIST",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "NUS High Best in Higher Malay",
+        "award": "SUBJECT AWARD",
+        "ranking": "",
+        "filename": ""
+      },
+      {
         "title": "Mosque Tech Challenge",
         "award": "FIRST PRIZE",
         "ranking": "Champion",
@@ -21,6 +51,42 @@
     "year": "2025",
     "grade": "Secondary 3",
     "items": [
+      {
+        "title": "AIO",
+        "award": "GOLD",
+        "ranking": "",
+        "filename": "2025AIO.pdf"
+      },
+      {
+        "title": "National Junior Informatics Olympiad (NJIO)",
+        "award": "PERFECT SCORE",
+        "ranking": "Grade 9",
+        "filename": ""
+      },
+      {
+        "title": "Kompetisi Sains Ruangguru (KSR) — SMP Mathematics",
+        "award": "NATIONAL BRONZE",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "NUS High Hackathon — Fren",
+        "award": "3RD PLACE",
+        "ranking": "Team",
+        "filename": ""
+      },
+      {
+        "title": "OSN Science (IPA) — Gresik District",
+        "award": "3RD PLACE",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "NUS High Best in Higher Malay",
+        "award": "SUBJECT AWARD",
+        "ranking": "",
+        "filename": ""
+      },
       {
         "title": "NOI",
         "award": "GOLD",
@@ -69,6 +135,36 @@
     "year": "2024",
     "grade": "Secondary 2",
     "items": [
+      {
+        "title": "NUS High Best in Higher Malay",
+        "award": "SUBJECT AWARD",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "OSN Informatics Open Contest",
+        "award": "SILVER",
+        "ranking": "360 points",
+        "filename": ""
+      },
+      {
+        "title": "SASMO",
+        "award": "GOLD",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "AI Singapore Internship",
+        "award": "INTERNSHIP",
+        "ranking": "Malay-language data curation for SEA-LION",
+        "filename": ""
+      },
+      {
+        "title": "SIMCC International Talent (SIT)",
+        "award": "TRI AWARD",
+        "ranking": "2023–24",
+        "filename": ""
+      },
       {
         "title": "AIO",
         "award": "GOLD",
@@ -136,6 +232,24 @@
     "grade": "Secondary 1",
     "items": [
       {
+        "title": "AMO",
+        "award": "GOLD",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "SMC",
+        "award": "GOLD",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "VANDA",
+        "award": "SILVER",
+        "ranking": "",
+        "filename": ""
+      },
+      {
         "title": "AIO",
         "award": "GOLD",
         "ranking": "",
@@ -190,6 +304,24 @@
     "grade": "Primary 6",
     "items": [
       {
+        "title": "ICAS Science",
+        "award": "HIGH DISTINCTION",
+        "ranking": "99th country percentile",
+        "filename": ""
+      },
+      {
+        "title": "AMC",
+        "award": "DISTINCTION",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "Bebras Challenge (November)",
+        "award": "SILVER",
+        "ranking": "",
+        "filename": ""
+      },
+      {
         "title": "PSLE",
         "award": "AL5",
         "ranking": "1st in School and best in Mathematics",
@@ -233,7 +365,7 @@
       },
       {
         "title": "BEBRAS",
-        "award": "GOLD",
+        "award": "EXEMPLARY",
         "ranking": "1st in Singapore",
         "filename": "2022BEBRAS.pdf"
       },
@@ -273,6 +405,12 @@
     "year": "2021",
     "grade": "Primary 5",
     "items": [
+      {
+        "title": "Synthesis Synthlympics",
+        "award": "2ND PLACE",
+        "ranking": "Team",
+        "filename": ""
+      },
       {
         "title": "RIPMWC by Raffles Institution",
         "award": "HIGH DISTINCTION",
@@ -394,6 +532,12 @@
     "grade": "Primary 4",
     "items": [
       {
+        "title": "Udacity Introduction to Programming Nanodegree",
+        "award": "COMPLETED",
+        "ranking": "",
+        "filename": ""
+      },
+      {
         "title": "SMKC",
         "award": "PERFECT SCORE",
         "ranking": "",
@@ -477,6 +621,18 @@
     "year": "2019",
     "grade": "Primary 3",
     "items": [
+      {
+        "title": "VANDA",
+        "award": "SILVER",
+        "ranking": "",
+        "filename": ""
+      },
+      {
+        "title": "DrCT",
+        "award": "BRONZE",
+        "ranking": "",
+        "filename": ""
+      },
       {
         "title": "YALA Scholarship",
         "award": "PLATINUM",

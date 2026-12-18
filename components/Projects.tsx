@@ -2,6 +2,14 @@
 
 const projects = [
   {
+    title: 'Skim Pintar',
+    description: 'Mosque donation platform with recurring pledges, PayNow QR codes and an admin dashboard. Built for Mosque Tech Challenge 2026.',
+    tags: ['TypeScript', 'Next.js', 'Supabase'],
+    url: 'https://skimpintar.com',
+    repo: 'https://github.com/dzuizz/skim-pintar',
+    live: true,
+  },
+  {
     title: 'dzuizz.com',
     description: 'Personal portfolio website with a Kuromi-inspired design.',
     tags: ['Next.js', 'React', 'Tailwind'],
@@ -18,11 +26,8 @@ export default function Projects() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-8">
           {projects.map((p, i) => (
-            <a
+            <div
               key={i}
-              href={p.url}
-              target="_blank"
-              rel="noopener noreferrer"
               className="group relative p-4 rounded-xl transition-all duration-300 kuromi-border"
               style={{ background: 'var(--card)' }}
               onMouseEnter={(e) => {
@@ -39,7 +44,7 @@ export default function Projects() {
                   className="font-[family-name:var(--font-display)] text-sm font-semibold"
                   style={{ color: 'var(--text)' }}
                 >
-                  {p.title}
+                  <a href={p.url} target="_blank" rel="noopener noreferrer" className="hover:underline">{p.title}</a>
                 </h3>
                 <svg
                   className="w-3.5 h-3.5 shrink-0 mt-0.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
@@ -66,7 +71,12 @@ export default function Projects() {
                   </span>
                 ))}
               </div>
-            </a>
+              {p.repo && (
+                <a href={p.repo} target="_blank" rel="noopener noreferrer" className="mt-3 inline-block text-xs hover:underline" style={{ color: 'var(--muted)' }}>
+                  GitHub
+                </a>
+              )}
+            </div>
           ))}
 
           {/* Coming soon placeholder */}
